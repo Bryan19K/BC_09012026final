@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularios Interactivos</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-content">[Bryan Alxander Calderon Martinez]</div>
+        <div class="user-icon">
+    <img src="imagen/usuario.png" alt="User" class="img-profile">
+</div>
+    </header>
+
+    <div class="main-container">
+        <nav class="sidebar">
+            <ul>
+                <li>Menu 1</li>
+                <li>Menu 2</li>
+            </ul>
+        </nav>
+
+        <main class="content">
+            <section class="form-section">
+                <h3>Formulario para Multiplicar</h3>
+                <div class="input-group">
+                    <label>Número 1</label>
+                    <input type="number" id="num1">
+                </div>
+                <div class="input-group">
+                    <label>Número 2</label>
+                    <input type="number" id="num2">
+                </div>
+                <button id="btnMultiplicar" class="btn-green">Multiplicar</button>
+                
+                <div class="result-group">
+                    <label>Resultado</label>
+                    <div id="resultadoMult" class="result-box"></div>
+                </div>
+                <div class="result-group">
+                    <label>Fecha actual</label>
+                    <div id="fechaActual" class="result-box"></div>
+                </div>
+            </section>
+
+            <section class="form-section border-left">
+                <h3>Formulario de registro personal</h3>
+                <div class="input-group">
+                    <label>Nombre</label>
+                    <input type="text" id="regNombre">
+                </div>
+                <div class="input-group">
+                    <label>Apellido</label>
+                    <input type="text" id="regApellido">
+                </div>
+                <button id="btnRegistrar" class="btn-red">Registrar</button>
+                
+                <div class="result-group">
+                    <label>Nombre completo</label>
+                    <div id="nombreCompleto" class="result-box"></div>
+>
+<div class="user-icon-bottom">
+    <img src="imagen/usuario.png" alt="User" class="img-profile">
+</div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="main-footer">
+        Derechos reservados a [Bryan Alexander Calderon Martinez]
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
